@@ -1,0 +1,1 @@
+img = cv2.imread(r"C:\Users\atalh\Desktop\Study Material\DIP LAB\Lab1\Input Images\1.jpg",0)
