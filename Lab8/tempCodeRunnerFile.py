@@ -1,0 +1,1 @@
+img = cv2.imread(r"C:\Users\atalh\Desktop\Study Material\DIP LAB\Lab8\balloonGrayNoisy.jpg",0)
